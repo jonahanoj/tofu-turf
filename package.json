@@ -1,0 +1,25 @@
+{
+  "name": "tofu-turf",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node build.mjs --watch",
+    "server": "node server.mjs",
+    "lan": "node server.mjs --lan",
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "@fontsource/dela-gothic-one": "^6.0.1",
+    "@fontsource/m-plus-rounded-1c": "^6.0.1",
+    "three": "^0.188.0",
+    "ws": "^8.23.4"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

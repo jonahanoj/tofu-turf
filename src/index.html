@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,"><title>Tofu Turf</title><style>/*CSS*/</style></head>
+<body>
+<canvas id="view"></canvas>
+<div id="hud">
+  <div id="hurt"></div><div id="tags"></div>
+  <div id="top"><div id="team1" class="squad"></div><b id="sc1" class="sc"></b><div id="clock">3:00</div><b id="sc2" class="sc r"></b><div id="team2" class="squad r"></div></div><div id="marks"></div>
+  <div id="feed"></div>
+  <div id="cross"><s></s><s></s><s></s><s></s><em></em><div id="mark"></div></div>
+  <div id="banner"></div>
+  <div id="dead"><b id="deadby"></b><span id="deadt"></span></div>
+  <div id="kit">
+    <div id="soak"><div class="block"><div class="fill"></div></div><div class="lbl"><b id="soakn">100</b><span>Soak</span></div></div>
+    <div id="bomb"><b>E</b><span>Dumpling</span></div>
+    <div id="spec"><b>Q</b><span>Big Squeeze</span></div>
+  </div>
+  <div id="corner"><div id="score">0000p</div><canvas id="map"></canvas></div>
+</div>
+<main id="menu" class="screen"><section class="panel">
+  <h1><span>Tofu</span><span>Turf</span></h1>
+  <h2>Mode</h2><div id="modes" class="cards"></div>
+  <h2>Arena</h2><div id="arenas" class="seg"></div>
+  <h2>Weapon</h2><div id="weapons" class="chips"></div><div id="winfo"></div>
+  <h2>Rivals</h2><div id="levels" class="seg"><button data-v="mild">Mild</button><button data-v="medium">Medium</button><button data-v="spicy">Spicy</button></div>
+  <div class="row"><button id="play" class="go">Play solo</button><button id="online_" class="go alt">Play online</button></div>
+  <ul class="keys"><li><kbd>WASD</kbd> Move</li><li><kbd>Click</kbd> Shoot</li><li><kbd>Shift</kbd> Melt and swim</li><li><kbd>Space</kbd> Jump</li><li><kbd>E</kbd> Bomb</li><li><kbd>Q</kbd> Big Squeeze</li></ul>
+</section></main>
+<div id="online" class="screen"><section class="panel">
+  <div id="ojoinbox"><h2 class="big">Play online</h2><label>Your name<input id="oname" type="text" maxlength="14" placeholder="Tofu" autocomplete="off"></label>
+    <button id="ocreate" class="go">Create a room</button><div class="row"><input id="ocodein" type="text" maxlength="4" placeholder="Room code" aria-label="Room code" autocomplete="off"><button id="ojoin" class="go alt">Join</button></div><p id="oerr" role="alert"></p><button id="oback" class="plain">Back</button></div>
+  <div id="olobby" hidden><div class="codeline"><span>Room code</span><b id="ocode"></b></div><div class="teams"><div id="ot1"></div><div id="ot2"></div></div>
+    <div class="grid"><label>Your weapon<select id="oweapon"></select></label><label>Mode<select id="omode"></select></label><label>Arena<select id="oarena"></select></label><label>Bots<select id="olevel"></select></label></div><label>Fill empty spots with bots<input id="obots" type="checkbox"></label>
+    <p id="ohint"></p><div class="row"><button id="ostart" class="go">Start match</button><button id="oleave" class="plain">Leave room</button></div></div>
+</section></div>
+<div id="pause" class="screen"><section class="panel small"><h2 class="big" id="ptitle">Paused</h2>
+  <label>Mouse speed<input id="sens" type="range" min=".2" max="3" step=".05"></label><label>Volume<input id="vol" type="range" min="0" max="1" step=".02"></label><label>Music<input id="music" type="range" min="0" max="1" step=".02"></label>
+  <label>Graphics<select id="quality"><option value="high">High</option><option value="medium">Medium</option><option value="low">Low</option></select></label><label>Invert vertical look<input id="invert" type="checkbox"></label>
+  <button id="resume" class="go">Resume</button><button id="quit" class="plain">Leave match</button></section></div>
+<div id="tally"><div class="dim"></div><div class="lab"><div><span id="tl1"></span><b id="tn1">?</b></div><div><span id="tl2"></span><b id="tn2">?</b></div></div><div class="tug"><div class="l"></div><div class="r"></div><i></i></div><div class="flash"></div></div>
+<div id="stamp"></div>
+<div id="result" class="screen"><section class="panel"><p id="rmode"></p><div class="vs"><b id="rs1"></b><b id="rs2"></b></div><table id="rtable"></table><div class="row"><button id="again" class="go">Play again</button><button id="tomenu" class="plain">Main menu</button></div></section></div>
+<div id="wipe"></div><div id="toast" role="status"></div>
+<div id="loading"><p>Pressing the tofu…</p></div>
+<script>/*JS*/</script>
+</body></html>
